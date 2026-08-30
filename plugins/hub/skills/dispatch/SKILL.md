@@ -162,6 +162,10 @@ Read the skeleton at `templates/prompt-skeleton.md` (relative to this skill's di
 
 Keep the screenshot bullet on backend-only work. Its "no rendered-output change" branch is the answer, and deleting the bullet is what makes the question get skipped. Both bullets exist because they were the two most-repeated things the reader had to ask for across 65 dispatches — 25 screenshot requests and 11 "what did this actually land" requests, on top of a further 21 asks about whether review had run.
 
+**Required for code-changing dispatches:**
+
+- `## Review` — multi-angle review loop expectation. Default: after local checks green, spawn parallel reviewer subagents (correctness + design/scope + pathway, plus security if relevant); iterate until reviewers converge with no Important findings (typically ~3 rounds); address each round's findings in a follow-up commit or fold-in; document round outcomes in the Report. Use the codebase's review skill if one exists (e.g. `/review`, `/security-review`). Without this, agents only run reviews when the target repo's conventions push them to — fragile.
+
 **Optional sections (include only when they earn their keep):**
 
 - `## Pointers` — bare list of paths, URLs, commands. **No prose paragraphs.** Trust the agent to read what's named.
