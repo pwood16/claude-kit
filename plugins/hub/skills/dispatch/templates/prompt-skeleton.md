@@ -46,4 +46,17 @@ REVIEW: code-changing dispatches carry a `## Review` section requiring a multi-r
 multi-angle loop (~3 rounds: correctness, design/scope, pathway/CI-DX) before the draft
 PR. State in the report which rounds ran and what they used, so the reader does not have
 to ask whether review happened.
+
+RESEARCH: when the dispatch will web-search to reach a conclusion (an estimate, a product or
+vendor pick, a "what's standard" question), write `## Task` as the question, not your guess.
+Leave out any number, brand, option or verdict you are leaning toward. A briefed hypothesis
+turns into search queries, and the results then confirm it ("search smuggling", Dan Shapiro,
+2026-12-08). Add to `## Don't`:
+
+  No guessed answers in search queries — no candidate number, price, date, verdict or
+  favoured brand. Search the question, look for whole-distribution sources (survey, spec
+  chart, government data) before collecting examples, and run one query for the opposite
+  of your conclusion.
+
+and require the report to list the search queries it ran.
 -->
